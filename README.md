@@ -1,44 +1,54 @@
 # demand-forecasting-supply-chain-analytics
 Demand forecasting and production planning analysis for a fashion retail supply chain, using scenario based forecasting, capacity constraints, and sensitivity analysis to support data driven inventory and sourcing decisions. 
 
-# Demand Forecasting & Supply Chain Analytics
+# Demand Forecasting & Production Planning under Uncertainty  
+### Sport Obermeyer Supply Chain Case (Logistics & Supply Chain Analytics)
 
-## Overview
-This project explores demand forecasting and production planning in a fashion retail supply chain context, where decisions must be made under demand uncertainty, capacity constraints, and sourcing limitations.
+## Project Overview
+This project analyses demand forecasting and initial production planning decisions for a fashion retail supply chain under high demand uncertainty. The case is based on the Sport Obermeyer skiwear supply chain and focuses on balancing inventory risk, capacity constraints, and sourcing decisions across Hong Kong and China.
 
-The objective is to demonstrate how structured analytics can support inventory and production decisions when forecasts are imperfect and operational trade-offs are unavoidable.
+The analysis replicates a real-world planning problem faced by senior operations leadership, where production commitments must be made before reliable market demand information is available.
 
 ## Business Problem
-Fashion retailers must commit to production quantities before true demand is known. Overproduction leads to markdowns and waste, while underproduction results in lost sales and dissatisfied customers.
+The firm must:
+- Commit to an initial production quantity before demand is observed
+- Allocate production across sourcing locations with different cost structures, lead times, and minimum order quantities
+- Manage the trade-off between stockouts and excess inventory
+- Make sourcing decisions under uncertainty and operational constraints
 
-This project addresses:
-- How initial production quantities should be allocated across product styles
-- How demand uncertainty impacts sourcing and capacity decisions
-- How sensitivity and scenario analysis can improve decision robustness
+## Analytical Approach
+The analysis follows a structured decision-science framework:
 
-## Methodology
-The analysis applies:
-- Scenario-based demand forecasting
-- Comparison of forecast inputs and aggregation approaches
-- Sensitivity analysis under different capacity and sourcing assumptions
-- Visual decision support for production planning
+- Aggregation of multi-expert demand forecasts
+- Quantification of demand uncertainty using forecast dispersion
+- Scenario-based demand modelling using probabilistic distributions
+- Capacity-constrained optimisation of initial production quantities
+- Sensitivity analysis on sourcing location assumptions (Hong Kong vs China)
 
-## Key Insights
-- Forecast aggregation reduces the risk of extreme over- or under-production
-- Capacity flexibility has a disproportionate impact on high-variance products
-- Early production commitment should reflect demand uncertainty, not point estimates
+## Key Modelling Assumptions
+- Demand for each product style is modelled as a random variable
+- Forecast variance reflects disagreement across expert forecasts
+- Initial production capacity is constrained
+- Minimum order quantities differ by sourcing location
+- Cost differences across styles are excluded in the base model
 
-## Business Recommendations
-- Use forecast ranges rather than single-point forecasts for planning
-- Prioritise flexibility in sourcing for high-uncertainty styles
-- Align production strategy with demand variability profiles
+## Insights & Recommendations
+- Styles with lower forecast variance should receive higher initial production allocation
+- Deferring production for high-uncertainty styles reduces downside inventory risk
+- Hong Kong sourcing offers greater flexibility for uncertain demand
+- China sourcing improves unit economics but increases commitment risk
+- A hybrid sourcing strategy improves expected profitability under uncertainty
 
-## Tools & Skills Demonstrated
-- Demand forecasting under uncertainty
-- Supply chain and production planning analytics
-- Scenario and sensitivity analysis
-- Data-driven decision support
-- Business-oriented analytical communication
+## Tools & Techniques
+- Statistical modelling of demand uncertainty
+- Scenario analysis and sensitivity testing
+- Decision-making under uncertainty
+- Supply chain capacity planning
 
-## Notes
-Data and assumptions have been simplified and anonymised for demonstration purposes. This repository focuses on analytical reasoning and decision-making rather than proprietary case details.
+## Academic Context
+This project was completed as part of the Logistics & Supply Chain Analytics module at Imperial College Business School.  
+To maintain academic integrity, proprietary datasets and full solution code are not included.
+
+## Author
+Priyal Pajwani  
+MSc Business Analytics, Imperial College London
